@@ -1,0 +1,16 @@
+
+{
+  "meta": {
+    "input_types": [],
+    "confidence_score": 0.0
+  },
+  "intent": {
+    "summary": "",
+    "domain": ""
+  },
+  "functional_requirements": [],
+  "technical_constraints": [],
+  "expected_outputs": [],
+  "open_questions": [],
+  "rejection_reason": null
+}
